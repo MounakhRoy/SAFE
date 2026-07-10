@@ -1,0 +1,9 @@
+opencv-python>=4.8,<5  # 5.0+ removed cv2.CascadeClassifier from the top-level module
+numpy
+scikit-learn
+pyttsx3
+pandas
+streamlit
+streamlit-autorefresh
+tensorflow
+matplotlib

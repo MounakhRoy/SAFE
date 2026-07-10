@@ -1,0 +1,27 @@
+# Biometric / personal data -- never committed. Regenerate locally instead.
+attendance_system/data/*.pkl
+attendance_system/Attendance/*.csv
+anti_spoofing/genuine/
+anti_spoofing/spoof/
+anti_spoofing/genuine_storage/
+anti_spoofing/spoof_storage/
+anti_spoofing/output_frames/
+!**/.gitkeep
+
+# Trained model artifacts -- regenerate via train_spoof_model.py
+anti_spoofing/anti_spoofing_model.h5
+anti_spoofing/training_plots/
+
+# Presentation deck -- kept local, not published
+docs/PGDSMA_Project_SAFE_Presentation.pdf
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
